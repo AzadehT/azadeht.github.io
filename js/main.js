@@ -2,6 +2,7 @@ $(document).ready(function(){
 
 	//Navigation menu scrollTo
 	$('header nav ul li a').click(function(event){
+		if (!(this.getAttribute('href') || '').startsWith('#')) return;
 		event.preventDefault();
 		var section = $(this).attr('href');
 		var section_pos = $(section).position();
